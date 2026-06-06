@@ -1,0 +1,7 @@
+__pycache__/*.pyc
+
+# Ignore local secrets and credentials
+**/.env
+**/firebase/service_account.json
+**/venv_win/
+**/venv/
